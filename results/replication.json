@@ -1,0 +1,573 @@
+{
+ "meta": {
+  "n_train": 200,
+  "n_test": 1000,
+  "p": 5,
+  "R": 500,
+  "n_trees": 300,
+  "var_f": 50.86450252136564,
+  "snrs": [
+   0.05000000000000001,
+   0.08511187200780794,
+   0.14488061513346964,
+   0.24662120743304702,
+   0.419807852829051,
+   0.7146126447571773,
+   1.21644039911468,
+   2.0706703910915083,
+   3.5247726659387624,
+   6.0,
+   20.0,
+   100.0
+  ],
+  "methods": [
+   "Bagging",
+   "Random features 0.2",
+   "Random features 0.4",
+   "Random features 0.6",
+   "Random features 0.8"
+  ]
+ },
+ "rows": [
+  {
+   "snr": 0.05000000000000001,
+   "method": "Bagging",
+   "test_error": 1141.4703634434504,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 0.05000000000000001,
+   "method": "Random features 0.2",
+   "test_error": 1093.8234650154802,
+   "diff_vs_bagging": 47.6468984279704,
+   "diff_se": 0.9368442627058529,
+   "gain_vs_bagging": 4.139718875804517,
+   "gain_se": 0.07631368581752322
+  },
+  {
+   "snr": 0.05000000000000001,
+   "method": "Random features 0.4",
+   "test_error": 1114.84415715833,
+   "diff_vs_bagging": 26.626206285120684,
+   "diff_se": 0.6058550779571895,
+   "gain_vs_bagging": 2.313516995358645,
+   "gain_se": 0.05020051925806243
+  },
+  {
+   "snr": 0.05000000000000001,
+   "method": "Random features 0.6",
+   "test_error": 1127.7328189484972,
+   "diff_vs_bagging": 13.737544494953413,
+   "diff_se": 0.44137529752727733,
+   "gain_vs_bagging": 1.1910157079442725,
+   "gain_se": 0.037305900770927686
+  },
+  {
+   "snr": 0.05000000000000001,
+   "method": "Random features 0.8",
+   "test_error": 1135.953850617779,
+   "diff_vs_bagging": 5.516512825671669,
+   "diff_se": 0.3631108414313177,
+   "gain_vs_bagging": 0.47649172849669597,
+   "gain_se": 0.031215729853580895
+  },
+  {
+   "snr": 0.08511187200780794,
+   "method": "Bagging",
+   "test_error": 675.0157014530965,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 0.08511187200780794,
+   "method": "Random features 0.2",
+   "test_error": 647.6642129235896,
+   "diff_vs_bagging": 27.351488529506867,
+   "diff_se": 0.5582454322191867,
+   "gain_vs_bagging": 4.021794060893695,
+   "gain_se": 0.07789327015923195
+  },
+  {
+   "snr": 0.08511187200780794,
+   "method": "Random features 0.4",
+   "test_error": 659.3981090829758,
+   "diff_vs_bagging": 15.617592370120787,
+   "diff_se": 0.37981726090948853,
+   "gain_vs_bagging": 2.296012556711312,
+   "gain_se": 0.05359664817484988
+  },
+  {
+   "snr": 0.08511187200780794,
+   "method": "Random features 0.6",
+   "test_error": 667.0439238373447,
+   "diff_vs_bagging": 7.9717776157520275,
+   "diff_se": 0.2621047743759062,
+   "gain_vs_bagging": 1.1695338248550136,
+   "gain_se": 0.03765606097825775
+  },
+  {
+   "snr": 0.08511187200780794,
+   "method": "Random features 0.8",
+   "test_error": 672.0364221533048,
+   "diff_vs_bagging": 2.9792792997918167,
+   "diff_se": 0.22898574563420476,
+   "gain_vs_bagging": 0.43437678670396457,
+   "gain_se": 0.0334179411606269
+  },
+  {
+   "snr": 0.14488061513346964,
+   "method": "Bagging",
+   "test_error": 399.12060216483485,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 0.14488061513346964,
+   "method": "Random features 0.2",
+   "test_error": 382.4328087010076,
+   "diff_vs_bagging": 16.68779346382718,
+   "diff_se": 0.39352612066667,
+   "gain_vs_bagging": 4.141356401742132,
+   "gain_se": 0.09301866275195966
+  },
+  {
+   "snr": 0.14488061513346964,
+   "method": "Random features 0.4",
+   "test_error": 388.6722642837315,
+   "diff_vs_bagging": 10.448337881103322,
+   "diff_se": 0.2644098697539496,
+   "gain_vs_bagging": 2.593618146094733,
+   "gain_se": 0.06304520458824436
+  },
+  {
+   "snr": 0.14488061513346964,
+   "method": "Random features 0.6",
+   "test_error": 393.2714968296864,
+   "diff_vs_bagging": 5.849105335148433,
+   "diff_se": 0.18267489649619448,
+   "gain_vs_bagging": 1.451052283831385,
+   "gain_se": 0.04429943367408835
+  },
+  {
+   "snr": 0.14488061513346964,
+   "method": "Random features 0.8",
+   "test_error": 396.6805338768721,
+   "diff_vs_bagging": 2.4400682879627795,
+   "diff_se": 0.1316475210477572,
+   "gain_vs_bagging": 0.603044897344376,
+   "gain_se": 0.03249254578199662
+  },
+  {
+   "snr": 0.24662120743304702,
+   "method": "Bagging",
+   "test_error": 237.26355070814327,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 0.24662120743304702,
+   "method": "Random features 0.2",
+   "test_error": 227.79253437952264,
+   "diff_vs_bagging": 9.471016328620628,
+   "diff_se": 0.2698556973633593,
+   "gain_vs_bagging": 3.946343590324369,
+   "gain_se": 0.1074941319726689
+  },
+  {
+   "snr": 0.24662120743304702,
+   "method": "Random features 0.4",
+   "test_error": 230.3397345547132,
+   "diff_vs_bagging": 6.923816153430065,
+   "diff_se": 0.1810448693734862,
+   "gain_vs_bagging": 2.8905356199525305,
+   "gain_se": 0.07190388834124078
+  },
+  {
+   "snr": 0.24662120743304702,
+   "method": "Random features 0.6",
+   "test_error": 233.31669301586905,
+   "diff_vs_bagging": 3.946857692274226,
+   "diff_se": 0.12034490719117044,
+   "gain_vs_bagging": 1.6458977005261974,
+   "gain_se": 0.04833208232141352
+  },
+  {
+   "snr": 0.24662120743304702,
+   "method": "Random features 0.8",
+   "test_error": 235.5654372121303,
+   "diff_vs_bagging": 1.6981134960129771,
+   "diff_se": 0.08452260890675924,
+   "gain_vs_bagging": 0.7056216485815939,
+   "gain_se": 0.03477589257264326
+  },
+  {
+   "snr": 0.419807852829051,
+   "method": "Bagging",
+   "test_error": 141.92427427238331,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 0.419807852829051,
+   "method": "Random features 0.2",
+   "test_error": 137.46587316164764,
+   "diff_vs_bagging": 4.458401110735649,
+   "diff_se": 0.17496063383121999,
+   "gain_vs_bagging": 3.086347813105256,
+   "gain_se": 0.11754556749564692
+  },
+  {
+   "snr": 0.419807852829051,
+   "method": "Random features 0.4",
+   "test_error": 137.71861094119757,
+   "diff_vs_bagging": 4.20566333118571,
+   "diff_se": 0.11313227039726546,
+   "gain_vs_bagging": 2.9323415133350768,
+   "gain_se": 0.07551277536807291
+  },
+  {
+   "snr": 0.419807852829051,
+   "method": "Random features 0.6",
+   "test_error": 139.31772633333202,
+   "diff_vs_bagging": 2.606547939051267,
+   "diff_se": 0.07469125156104359,
+   "gain_vs_bagging": 1.819583118681283,
+   "gain_se": 0.05029350575392439
+  },
+  {
+   "snr": 0.419807852829051,
+   "method": "Random features 0.8",
+   "test_error": 140.786777409036,
+   "diff_vs_bagging": 1.1374968633472917,
+   "diff_se": 0.05141268900024251,
+   "gain_vs_bagging": 0.7925113074808839,
+   "gain_se": 0.03551324992615429
+  },
+  {
+   "snr": 0.7146126447571773,
+   "method": "Bagging",
+   "test_error": 85.32901874207775,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 0.7146126447571773,
+   "method": "Random features 0.2",
+   "test_error": 83.842796985066,
+   "diff_vs_bagging": 1.4862217570117355,
+   "diff_se": 0.11967082396877012,
+   "gain_vs_bagging": 1.69704811822836,
+   "gain_se": 0.13792524236797238
+  },
+  {
+   "snr": 0.7146126447571773,
+   "method": "Random features 0.4",
+   "test_error": 82.80064058085202,
+   "diff_vs_bagging": 2.5283781612257252,
+   "diff_se": 0.07611060071440362,
+   "gain_vs_bagging": 2.940700942322765,
+   "gain_se": 0.08640642215185473
+  },
+  {
+   "snr": 0.7146126447571773,
+   "method": "Random features 0.6",
+   "test_error": 83.66253183156128,
+   "diff_vs_bagging": 1.666486910516459,
+   "diff_se": 0.0496839531908863,
+   "gain_vs_bagging": 1.9390965717736095,
+   "gain_se": 0.05678538824950713
+  },
+  {
+   "snr": 0.7146126447571773,
+   "method": "Random features 0.8",
+   "test_error": 84.56539119558197,
+   "diff_vs_bagging": 0.7636275464957756,
+   "diff_se": 0.03331168555107221,
+   "gain_vs_bagging": 0.8869553392186864,
+   "gain_se": 0.038469253864817234
+  },
+  {
+   "snr": 1.21644039911468,
+   "method": "Bagging",
+   "test_error": 52.288065330069806,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 1.21644039911468,
+   "method": "Random features 0.2",
+   "test_error": 52.98718451887854,
+   "diff_vs_bagging": -0.6991191888087372,
+   "diff_se": 0.09430377630748721,
+   "gain_vs_bagging": -1.4231524388684935,
+   "gain_se": 0.17864136945130088
+  },
+  {
+   "snr": 1.21644039911468,
+   "method": "Random features 0.4",
+   "test_error": 50.87338638479544,
+   "diff_vs_bagging": 1.4146789452743633,
+   "diff_se": 0.05862876824037193,
+   "gain_vs_bagging": 2.660482551716668,
+   "gain_se": 0.10762071441214749
+  },
+  {
+   "snr": 1.21644039911468,
+   "method": "Random features 0.6",
+   "test_error": 51.17309418025728,
+   "diff_vs_bagging": 1.1149711498125197,
+   "diff_se": 0.03692505223540653,
+   "gain_vs_bagging": 2.105578995604754,
+   "gain_se": 0.06765533693178527
+  },
+  {
+   "snr": 1.21644039911468,
+   "method": "Random features 0.8",
+   "test_error": 51.724435563047514,
+   "diff_vs_bagging": 0.5636297670222905,
+   "diff_se": 0.024225747385283134,
+   "gain_vs_bagging": 1.0669068891449769,
+   "gain_se": 0.04532142826669969
+  },
+  {
+   "snr": 2.0706703910915083,
+   "method": "Bagging",
+   "test_error": 33.103590838991074,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 2.0706703910915083,
+   "method": "Random features 0.2",
+   "test_error": 35.15003421606592,
+   "diff_vs_bagging": -2.046443377074843,
+   "diff_se": 0.07867919880486368,
+   "gain_vs_bagging": -6.295239162101032,
+   "gain_se": 0.24099270647217114
+  },
+  {
+   "snr": 2.0706703910915083,
+   "method": "Random features 0.4",
+   "test_error": 32.40202439241865,
+   "diff_vs_bagging": 0.7015664465724172,
+   "diff_se": 0.04752509448005044,
+   "gain_vs_bagging": 2.0640844959621956,
+   "gain_se": 0.1398196623719755
+  },
+  {
+   "snr": 2.0706703910915083,
+   "method": "Random features 0.6",
+   "test_error": 32.357564971784434,
+   "diff_vs_bagging": 0.7460258672066356,
+   "diff_se": 0.029630685852996757,
+   "gain_vs_bagging": 2.2267748898895436,
+   "gain_se": 0.08653577296836566
+  },
+  {
+   "snr": 2.0706703910915083,
+   "method": "Random features 0.8",
+   "test_error": 32.724786833693,
+   "diff_vs_bagging": 0.37880400529806446,
+   "diff_se": 0.017912072444223763,
+   "gain_vs_bagging": 1.1289487233898334,
+   "gain_se": 0.05240943910127184
+  },
+  {
+   "snr": 3.5247726659387624,
+   "method": "Bagging",
+   "test_error": 21.838160461545886,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 3.5247726659387624,
+   "method": "Random features 0.2",
+   "test_error": 24.703016215854692,
+   "diff_vs_bagging": -2.8648557543088065,
+   "diff_se": 0.06304287236141669,
+   "gain_vs_bagging": -13.261474345005281,
+   "gain_se": 0.2941868675066374
+  },
+  {
+   "snr": 3.5247726659387624,
+   "method": "Random features 0.4",
+   "test_error": 21.571191652615628,
+   "diff_vs_bagging": 0.2669688089302569,
+   "diff_se": 0.03820450838284364,
+   "gain_vs_bagging": 1.161079615460604,
+   "gain_se": 0.17068641341275995
+  },
+  {
+   "snr": 3.5247726659387624,
+   "method": "Random features 0.6",
+   "test_error": 21.30749353768545,
+   "diff_vs_bagging": 0.5306669238604372,
+   "diff_se": 0.023843569826779862,
+   "gain_vs_bagging": 2.3986411580266522,
+   "gain_se": 0.10571248346772205
+  },
+  {
+   "snr": 3.5247726659387624,
+   "method": "Random features 0.8",
+   "test_error": 21.54874100738814,
+   "diff_vs_bagging": 0.28941945415774406,
+   "diff_se": 0.013865054675261905,
+   "gain_vs_bagging": 1.3101543508257805,
+   "gain_se": 0.06244741800981102
+  },
+  {
+   "snr": 6.0,
+   "method": "Bagging",
+   "test_error": 15.197103851628937,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 6.0,
+   "method": "Random features 0.2",
+   "test_error": 18.38596288272609,
+   "diff_vs_bagging": -3.1888590310971523,
+   "diff_se": 0.056364891393272255,
+   "gain_vs_bagging": -21.29317276539137,
+   "gain_se": 0.3934615750372776
+  },
+  {
+   "snr": 6.0,
+   "method": "Random features 0.4",
+   "test_error": 15.113750692847296,
+   "diff_vs_bagging": 0.08335315878164096,
+   "diff_se": 0.03358427491189538,
+   "gain_vs_bagging": 0.41295424287159,
+   "gain_se": 0.2152914145321838
+  },
+  {
+   "snr": 6.0,
+   "method": "Random features 0.6",
+   "test_error": 14.776979672523991,
+   "diff_vs_bagging": 0.420124179104947,
+   "diff_se": 0.02037152568315846,
+   "gain_vs_bagging": 2.6938141752804614,
+   "gain_se": 0.12750707115459664
+  },
+  {
+   "snr": 6.0,
+   "method": "Random features 0.8",
+   "test_error": 14.94725566925095,
+   "diff_vs_bagging": 0.24984818237798506,
+   "diff_se": 0.012103434607737756,
+   "gain_vs_bagging": 1.6040624858101846,
+   "gain_se": 0.07554275111248115
+  },
+  {
+   "snr": 20.0,
+   "method": "Bagging",
+   "test_error": 8.780180129285178,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 20.0,
+   "method": "Random features 0.2",
+   "test_error": 12.33289559577799,
+   "diff_vs_bagging": -3.552715466492814,
+   "diff_se": 0.05111247533521522,
+   "gain_vs_bagging": -41.15162896800615,
+   "gain_se": 0.6355795713205293
+  },
+  {
+   "snr": 20.0,
+   "method": "Random features 0.4",
+   "test_error": 8.857295036868615,
+   "diff_vs_bagging": -0.07711490758343904,
+   "diff_se": 0.029739511281869354,
+   "gain_vs_bagging": -1.1295310752454353,
+   "gain_se": 0.3301963008319748
+  },
+  {
+   "snr": 20.0,
+   "method": "Random features 0.6",
+   "test_error": 8.449947614960292,
+   "diff_vs_bagging": 0.33023251432488404,
+   "diff_se": 0.01717386166875831,
+   "gain_vs_bagging": 3.637229911776424,
+   "gain_se": 0.1841316202183932
+  },
+  {
+   "snr": 20.0,
+   "method": "Random features 0.8",
+   "test_error": 8.586804892755179,
+   "diff_vs_bagging": 0.19337523652999658,
+   "diff_se": 0.009875340887108688,
+   "gain_vs_bagging": 2.137696373412804,
+   "gain_se": 0.10595197233013955
+  },
+  {
+   "snr": 100.0,
+   "method": "Bagging",
+   "test_error": 6.54409936005129,
+   "diff_vs_bagging": 0.0,
+   "diff_se": 0.0,
+   "gain_vs_bagging": 0.0,
+   "gain_se": 0.0
+  },
+  {
+   "snr": 100.0,
+   "method": "Random features 0.2",
+   "test_error": 10.234130130677338,
+   "diff_vs_bagging": -3.6900307706260476,
+   "diff_se": 0.04533111774802628,
+   "gain_vs_bagging": -57.4856702301121,
+   "gain_se": 0.8073167976792006
+  },
+  {
+   "snr": 100.0,
+   "method": "Random features 0.4",
+   "test_error": 6.697693162293039,
+   "diff_vs_bagging": -0.15359380224174876,
+   "diff_se": 0.026518979023525027,
+   "gain_vs_bagging": -2.713612984485678,
+   "gain_se": 0.4052873163435374
+  },
+  {
+   "snr": 100.0,
+   "method": "Random features 0.6",
+   "test_error": 6.234199880762857,
+   "diff_vs_bagging": 0.3098994792884335,
+   "diff_se": 0.01594848768794431,
+   "gain_vs_bagging": 4.561831116616318,
+   "gain_se": 0.23172771604629538
+  },
+  {
+   "snr": 100.0,
+   "method": "Random features 0.8",
+   "test_error": 6.349912227491204,
+   "diff_vs_bagging": 0.19418713256008557,
+   "diff_se": 0.008700491696523635,
+   "gain_vs_bagging": 2.8960185378557,
+   "gain_se": 0.12678905373266805
+  }
+ ]
+}
